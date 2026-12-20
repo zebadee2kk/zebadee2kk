@@ -1,21 +1,39 @@
 # Richard Ham
 
-**Head of IT at a UK FMCG brand** · Governed AI · Cyber security · Microsoft 365 & Azure · London
+**Head of IT · Governed AI · Agentic infrastructure · Cyber security · Microsoft 365 & Azure · London**
 
-20+ years in IT, mostly in MSPs, and now running IT end to end for an FMCG business.
-On GitHub I build practical tools for adopting AI safely: human approval at key points,
-audit trails and clear security boundaries.
+I have over 20 years of IT experience, including MSP delivery and end-to-end IT leadership
+in the FMCG sector. I build practical, governed AI systems with a focus on agent
+orchestration, secure execution, model routing, memory and cost visibility.
 
-I'm not a career developer. I build with AI coding tools (Claude Code, Codex) and hold the
-work to the same review, testing and security standards I'd expect from any team.
+I use AI-assisted engineering tools, including Claude Code and Codex, and apply the
+review, testing and security standards I would expect from any engineering team.
+My aim is to make AI useful in real operations without losing human control.
 
-## Featured work
+## Featured open-source tools
 
-| Repo | What it is | Status |
+Four portable, independently usable tools for building and operating governed AI systems.
+Each is currently documented as a **1.0.0rc1 release candidate**, not a stable v1.0 release.
+
+| Project | What it does |
+| :--- | :--- |
+| [AI Inference Router](https://github.com/zebadee2kk/ai-inference-router) | Routes chat workloads across configured local and compatible cloud backends, with explicit routing constraints and fallback. |
+| [Agent Memory Framework](https://github.com/zebadee2kk/agent-memory-framework) | Local, SQLite-backed, namespace-scoped persistent memory, deterministic retrieval and export/deletion controls. |
+| [AI FinOps Toolkit](https://github.com/zebadee2kk/ai-finops-toolkit) | Read-only, metadata-only AI usage and cost reporting using explicitly supplied usage records and pricing. |
+| [Agent Governance Toolkit](https://github.com/zebadee2kk/agent-governance-toolkit) | Manifest validation, advisory policy decisions and read-only reconciliation of declared and observed agent configurations. |
+
+These projects contain portable implementations and synthetic examples, not private
+deployment configurations or live data. See each repository for its tested environments,
+scope and limitations.
+
+## Agentic architecture and engineering
+
+| Project | Focus | Status |
 | :--- | :--- | :--- |
-| [SentinelForge](https://github.com/zebadee2kk/sentinelforge) | Containment and governance for AI agents: policy-as-code, audit trail, secret scanning and CodeQL in CI | Active development |
+| [SentinelForge](https://github.com/zebadee2kk/sentinelforge) | Agent containment, policy-as-code, audit trails and human approval | Active development |
+| [Hermes Autonomous Engineering Forge](https://github.com/zebadee2kk/hermes-dev-team-vm) | Provider-independent engineering workflows, scoped workers, assurance and human governance; built around Hermes Agent | Architecture and development |
 | [Hermes Enterprise Reference Architecture](https://github.com/zebadee2kk/hermes-enterprise-reference-architecture) | Reference design for governed agentic AI in SMB, MSP and enterprise environments | Reference docs |
-| [Best-practice repo template](https://github.com/zebadee2kk/best-practice-repo-template) | Repo template with security and governance standards built in | Template |
+| [Best-practice repo template](https://github.com/zebadee2kk/best-practice-repo-template) | Repository template with security and governance standards built in | Template |
 
 ## How I work
 
